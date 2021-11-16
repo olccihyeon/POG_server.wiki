@@ -1,8 +1,8 @@
 Welcome to the POG_server wiki!
 # Token
-- x-auth-toekn : 로그인 시마다 발급되는 jwt token
-- url : http://3.36.108.3:5000/ => 석현 서버 통신 서버 업뎃가능
-- url : http://13.124.69.82:5000/ => 신현 서버 통신 서버 업뎃가능 (테스트용)
+- x-auth-toekn : 로그인 시마다 발급되는 jwt token ( 한번 발급 받으면 
+- url : 서버 주소 생기면 추후 업뎃
+
 
 
 > ## User & pushtoken
