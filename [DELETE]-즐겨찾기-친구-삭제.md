@@ -1,6 +1,6 @@
 |  <center>메소드</center> |  <center>경로</center> |  <center> 설명 </center> |
 |:--------:|:--------:|:--------:|
-| <center>**DELETE**</center> | <center>/friends?name=hide on bush</center> | <center>친구 삭제</center> |
+| <center>**DELETE**</center> | <center>/friends?_id</center> | <center>친구 삭제</center> |
 
 
 
@@ -12,10 +12,10 @@
 ```
 
 ### Request Query
--  name : 삭제하고자 하는 user 닉네임
+-  _id : 삭제하고자 하는 friend id
 
 ### URL 쿼리문
-### /friends?name=hide on bush
+### /friends?_id=abcdfdf
 
 
 ### Response Body / status : 204 (삭제 후 남은 뷰)
