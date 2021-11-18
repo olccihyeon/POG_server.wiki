@@ -10,6 +10,9 @@
 {
 	//user 식별을 위한 디바이스 ID
 	"device_id":"abc123",
+        "firebaseToken" : "dfjdkfjdf"
+
+
        
 }
 ```
