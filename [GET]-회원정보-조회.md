@@ -10,7 +10,7 @@
 }
 ```
 
-### Respond Body #1 앱 첫 접속 시
+### Respond Body 
 ``` json
 {
     "success": true,
