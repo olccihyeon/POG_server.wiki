@@ -1,7 +1,7 @@
 Welcome to the POG_server wiki!
 # Token
 - x-auth-toekn : 로그인 시마다 발급되는 jwt token ( 한번 발급 받으면 
-- url : 서버 주소 생기면 추후 업뎃
+- url : http://3.35.214.115:5000
 
 
 
