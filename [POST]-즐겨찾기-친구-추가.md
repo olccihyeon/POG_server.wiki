@@ -39,6 +39,7 @@
                 "puuid": "i5gKTLvIA-uzreFN3aIsmEczktXZMRFUAQeyhTLTYqQl5Ygh2e5YenX8msliqkmpavsQjwura-IQcw",
                 "lol_id": "F5dwK0G06KJyIkJGV3nUc0_t8NVcIQPcB2-Hk_ZfzoRsww",
                 "rank": "III"
+                "leaguePoint": "23", 
             },
             {
                 "_id": "6193cc4da431796bfc07085e",
