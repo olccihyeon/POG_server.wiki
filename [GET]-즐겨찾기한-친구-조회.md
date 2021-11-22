@@ -33,7 +33,8 @@
                 "profileIconId": 4,
                 "puuid": "i5gKTLvIA-uzreFN3aIsmEczktXZMRFUAQeyhTLTYqQl5Ygh2e5YenX8msliqkmpavsQjwura-IQcw",
                 "lol_id": "F5dwK0G06KJyIkJGV3nUc0_t8NVcIQPcB2-Hk_ZfzoRsww",
-                "rank": "III"
+                "rank": "III",   
+                "leaguePoint" : 12
             },
             {
                 "_id": "6193cc4da431796bfc07085e",
@@ -47,6 +48,7 @@
                 "profileIconId": 907,
                 "puuid": "aN7F95MO-AESfQzYLg2HZt81Ic_EBEqbPTki6yOVVOp_Q07VX2UPg88rh6Qef-RoL222sqHDp1Q0uA",
                 "lol_id": "Bgu_qE73huDB0DTnCVj6U5T1YJN59rVBFenPlREuh4vK-1ruc8VukDnZ7w"
+                
             }
         ]
     }
